@@ -165,7 +165,7 @@ I'm actively seeking collaborations and roles in:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Naveen_R-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/naveen-r-dev)
 
-[![Email](https://img.shields.io/badge/Email-naveenr08012005@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naveenr.aidev@gmail.com)
+[![Email](https://img.shields.io/badge/Email-naveenr.aidev@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naveenr.aidev@gmail.com)
 
 [![Resume](https://img.shields.io/badge/📄_Resume-View_PDF-success?style=for-the-badge)](https://drive.google.com/file/d/1rpjeVqJMu9Lq5gtuyThpx9EYcl6h7lpq/view?usp=sharing)
 
