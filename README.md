@@ -161,13 +161,13 @@ I'm actively seeking collaborations and roles in:
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-naveenr--portfolio.lovable.app-blue?style=for-the-badge)](https://naveenr-portfolio-nine.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-naveenr--portfolio.vercel.app-blue?style=for-the-badge)](https://naveenr-portfolio-nine.vercel.app/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Naveen_R-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/naveen-r-4413822a1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Naveen_R-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/naveen-r-dev)
 
-[![Email](https://img.shields.io/badge/Email-naveenr08012005@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naveenr08012005@gmail.com)
+[![Email](https://img.shields.io/badge/Email-naveenr08012005@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naveenr.aidev@gmail.com)
 
-[![Resume](https://img.shields.io/badge/📄_Resume-View_PDF-success?style=for-the-badge)](https://drive.google.com/file/d/1-pi0Gl6Mgrlv-lx1Fnq6LLMilXxd5Wzr/view?usp=drive_link)
+[![Resume](https://img.shields.io/badge/📄_Resume-View_PDF-success?style=for-the-badge)](https://drive.google.com/file/d/1rpjeVqJMu9Lq5gtuyThpx9EYcl6h7lpq/view?usp=sharing)
 
 </div>
 
