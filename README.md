@@ -67,8 +67,12 @@ I engineer AI automation pipelines, document reasoning systems, and full-stack w
 ## GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Naveen-671&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=a63608&icon_color=a63608&text_color=78716c&cache_seconds=86400&date=2026-12-30" alt="Naveen R GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveen-671&theme=transparent&hide_border=true&layout=compact&langs_count=8&hide=html,css,scss,jupyter%20notebook&title_color=a63608&text_color=78716c&size_weight=0.5&count_weight=0.5&cache_seconds=86400&date=2026-12-30" alt="Top Languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Naveen-671&theme=transparent&date=2026-12-30" alt="Naveen R GitHub Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Naveen-671&theme=transparent&date=2026-12-30" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=Naveen-671&theme=transparent&hide_border=true&ring=e97542&fire=e97542&currStreakLabel=a63608&sideLabels=78716c&dates=78716c&currStreakNum=78716c&sideNums=78716c&date=2026-12-30" alt="Contribution Streak" />
 </p>
 
 <p align="center">
