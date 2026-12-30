@@ -1,182 +1,80 @@
-# Naveen R — Aspiring Full-Stack AI Developer
+# Naveen R
 
-<div align="center">
+**AI Automation & Full-Stack Engineer** · ScalePods (Remote) · Bangalore, Karnataka
 
-  [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=google-chrome)](https://naveenr-portfolio-nine.vercel.app/)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/naveen-r-4413822a1)
-  [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Naveen-671)
-  [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:naveenr08012005@gmail.com)
+I engineer AI automation pipelines, document reasoning systems, and full-stack web tools—from layout-aware VLM fine-tuning and vectorless RAG backends to streaming copilot UIs with human-in-the-loop approvals.
 
-</div>
-
-## 👨‍💻 About Me
-
-Final-year **Information Science & Engineering** student with a passion for building **scalable, production-ready AI applications** and modern web platforms. I specialize in the complete AI development lifecycle: **data ingestion → retrieval (RAG) → model orchestration → frontend UX**.
-
-### 🎯 Core Summary
-
-- 🤖 Practical experience building **RAG chatbots**, **AI agents**, and collaborative design tools
-- 🚀 Strong expertise in **Next.js**, **Node.js**, **Python**, **TypeScript**, **FastAPI**, **LangChain**, and **WebSockets/real-time sync**
-- 💼 Proven ability to deliver both backend workflows and user-facing dashboards with production concerns in mind (APIs, DBs, CI/CD)
+**[Portfolio](https://naveenr-portfolio-nine.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/naveen-r-dev/)** · **[Email](mailto:naveenr.aidev@gmail.com)** · **[Hugging Face](https://huggingface.co/Naveen671)** · **[LeetCode](https://leetcode.com/u/TPzIqmrcK5/)** · **[GeeksforGeeks](https://www.geeksforgeeks.org/user/naveenr09bgm/)**
 
 ---
 
-## 🛠️ Technical Skills
+## Experience
 
-### Languages
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-
-### Frontend Development
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Fabric.js](https://img.shields.io/badge/Fabric.js-FF6B6B?style=flat-square&logo=javascript&logoColor=white)
-
-### Backend & APIs
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST-02569B?style=flat-square&logo=rest&logoColor=white)
-
-### AI / ML
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=flat-square&logo=chainlink&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=flat-square&logo=ai&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white)
-![Vector DBs](https://img.shields.io/badge/Vector_DBs-4285F4?style=flat-square&logo=database&logoColor=white)
-
-### Infrastructure & Tools
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
+| Period | Role | Scope & Verified Impact |
+| :--- | :--- | :--- |
+| **Jun 2026 – Present** | **AI Automation Engineer** · ScalePods *(Remote)* | Co-develop a multi-channel sales outreach platform (Next.js, TypeScript, Supabase/PostgreSQL, Gmail/SMTP APIs), an embedded AI copilot with streaming tool-call timelines & human-in-the-loop approvals, and Dockerized n8n email/WhatsApp workflows. |
+| **Feb 2026 – May 2026** | **AI Developer Intern** · CryptoTech Laboratories | Fine-tuned multimodal VLMs (QLoRA) with layout-aware document analysis (**+65% checkbox & signature field recall**). Built a vectorless RAG backend (FastAPI, LangChain, PyMuPDF, Docling) and CrewAI + Qdrant + Pydantic + MCP-validated multi-agent workflows. |
+| **Oct 2025 – Jan 2026** | **AI Automation Intern** · ScalePods | Architected n8n, Apify, webhook, and Google Maps lead pipelines driving WhatsApp outreach for **500+ leads/week**, including conversational qualification, scheduling, calendar sync, and CRM updates. |
+| **Oct 2025 – Dec 2025** | **AI Intern** · Infosys Springboard *(Concurrent)* | Built a financial document intelligence platform (Python, FastAPI, LangChain, Transformers, React) for NER, sentence-level sentiment analysis, clause extraction, and grounded report Q&A. |
 
 ---
 
-## 🚀 Selected Projects
+## Selected Systems
 
-### 📄 Chat with PDF — RAG Chatbot
-**Web application for intelligent document interaction**
-- Implements **document ingestion**, **embeddings**, and **semantic retrieval**
-- Provides context-aware responses using **LangChain** and vector stores
-- Enables natural-language question answering over uploaded PDFs
-- **Tech Stack:** Python, LangChain, Vector Database, RAG
-
-### 🎨 Collaborative Web Designing Platform — AI Design→Code
-**Multi-user real-time design tool with AI-powered code generation**
-- Real-time collaboration using **Liveblocks** and **Fabric.js**
-- In-browser **Next.js** previews powered by **WebContainers**
-- Converts designs to working site code via **LLMs** and agent pipelines
-- **Tech Stack:** Next.js, React, Liveblocks, Fabric.js, WebContainers, LLMs
-
-### 📱 WhatsApp Outreach Automation (Intern Project)
-**End-to-end automation for lead generation and qualification**
-- Integrated **map scraping**, **workflow orchestration**, and **webhook-driven frontends**
-- Built AI conversational flows for lead qualification and calendar scheduling
-- Implemented dashboard sync for real-time monitoring
-- **Tech Stack:** n8n, FastAPI, AI Agents, Webhooks, Dashboard Integration
+| Project | Outcome | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[AI Shorts & Reels Factory](https://github.com/Naveen-671/AI-video-gen-automation)** | Local-first 9:16 video pipeline with SQLite WAL atomic job leasing, SHA-256 immutable approval binding, RAM/disk guardrails, and fail-closed outbox publishing. | Python · FastAPI · SQLite WAL · FFmpeg · Next.js | [Repo](https://github.com/Naveen-671/AI-video-gen-automation) |
+| **[Hierarchical Vectorless RAG Agent](https://github.com/Naveen-671/Vectorless-RAG-Agent)** | Replaces embedding chunk search with PageIndex hierarchical JSON tree navigation for traceable, section-level PDF Q&A with zero standing vector DB cost. | Python · FastAPI · LangChain · PageIndex · PyMuPDF · Docling · Groq | [Repo](https://github.com/Naveen-671/Vectorless-RAG-Agent) |
+| **[Hybrid Form Field Detection API](https://github.com/Naveen-671/form_field_detection)** | Modular FastAPI pipeline pairing `FFDNet-L` (YOLO11), PaddleOCR, and Qwen3.5-397B (NVIDIA NIM) with deterministic backend PyMuPDF redaction. | Python · FastAPI · YOLO11 · PaddleOCR · Qwen3.5 · PyMuPDF | [Repo](https://github.com/Naveen-671/form_field_detection) |
+| **[AI Collaborative Web Builder (Vibe)](https://github.com/Naveen-671/AI-Web-Builder)** | Multi-model codegen + real-time Liveblocks/Fabric.js canvas running previews inside E2B sandboxes and browser WebContainers (`Project → Message → Fragment`). | Next.js 15 · React 19 · tRPC 11 · Prisma 6 · Clerk · Inngest · E2B | [Live](https://vibe-seven-chi.vercel.app) · [Canvas](https://webdesigner-pi.vercel.app) · [Repo](https://github.com/Naveen-671/AI-Web-Builder) |
+| **[Closira Support Agent](https://github.com/Naveen-671/Closira-Agent)** | Stateful LangGraph `StateGraph` (Router → FAQ / Qualification / Escalation / Summary) with Pydantic structured outputs, `MemorySaver`, and SOP gap logging. | Python · LangGraph · LangChain · Groq (Llama 3.3 70B) · Pydantic | [Repo](https://github.com/Naveen-671/Closira-Agent) |
+| **[Financial Insight AI](https://github.com/Naveen-671/Financial-Insight-AI)** | Multi-model report analyzer combining spaCy NER, FinBERT sentiment, Groq risk-tiered clauses, and RAG chat with automatic in-memory fallback. | Python · FastAPI · PyTorch · FinBERT · spaCy · Pinecone · React | [Live](https://financial-insight-ai-three.vercel.app/) · [Repo](https://github.com/Naveen-671/Financial-Insight-AI) |
+| **[RepoLens](https://github.com/Naveen-671/RepoLens)** | AST-based GitHub repository architecture visualizer with interactive React Flow dependency graphs and a bundled `repolens` CLI binary. | TypeScript · ts-morph · simple-git · Express · React Flow · Vitest | [Live](https://repo-lens-eta.vercel.app) · [Repo](https://github.com/Naveen-671/RepoLens) |
 
 ---
 
-## 💼 Experience Highlights
+## Technical Stack
 
-✅ Built **production workflows** integrating scraping, n8n automation, and webhook-driven frontends
-
-✅ Implemented **RAG pipelines**, entity extraction, sentiment analysis, and document analytics for financial reporting use-cases
-
-✅ Developed **AI agent orchestration** systems for automated workflows and conversational interfaces
-
-✅ Created **real-time collaborative platforms** with WebSocket synchronization
-
-✅ Delivered end-to-end features from backend APIs to responsive frontend dashboards
-
----
-
-## 🎓 Education & Certifications
-
-**🎓 BE in Information Science & Engineering**
-*Visvesvaraya Technological University (VTU)*
-Expected Graduation: July 2026
-
-**📜 Certifications:**
-- Google Data Analytics
-- IBM AI Fundamentals
-- Hugging Face Agents Fundamentals
+| Layer | Tools |
+| :--- | :--- |
+| **AI / Agents / Retrieval** | LangChain · LangGraph · CrewAI · RAG (Vector & Vectorless) · MCP · Pydantic · QLoRA · VLMs · NLP |
+| **Languages** | Python · TypeScript · Java · SQL · C |
+| **Backend & APIs** | FastAPI · Node.js · Express · tRPC · REST APIs · SSE / WebSockets · Webhooks |
+| **Frontend & Real-Time** | Next.js · React · Tailwind CSS · Fabric.js · Liveblocks · WebContainers · React Flow |
+| **Data & Vector Stores** | PostgreSQL (Supabase) · SQLite (WAL) · MongoDB · Prisma · Qdrant · Pinecone |
+| **Infra & Automation** | Docker · n8n · Apify · Git · Postman · Vercel · E2B · FFmpeg |
 
 ---
 
-## 💻 How I Work
+## Education, Research & Certifications
 
-```typescript
-const workingStyle = {
-  emphasis: "Delivery-focused with measurable outcomes",
-  codeQuality: "Modular, testable services with clear API contracts",
-  documentation: "Well-commented methods/functions + concise README per module",
-  approach: "Iterative prototypes + measurable metrics (logs, tests, performance)",
-  mindset: "Production-ready mindset from day one"
-};
-```
+- **B.E. in Information Science and Engineering** — Bahubali College of Engineering, VTU Belagavi · Graduated **May 2026** · **CGPA: 9.22 / 10.0**
+- **Published Paper:** *Collaborative Web Designing Platform Using Liveblocks* — [IJRASET, Vol. 13, Issue XII (Dec 2025)](https://www.ijraset.com/best-journal/collaborative-web-designing-platform-using-liveblocks)
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<!-- GitHub Stats Card - Updates in real-time -->
-<img src="https://github-readme-stats.vercel.app/api?username=Naveen-671&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=86400&date=2026-03-13" alt="GitHub Stats" />
-
-<!-- GitHub Streak Stats - Updates daily -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Naveen-671&theme=radical&hide_border=true&date=2026-03-13" alt="GitHub Streak" />
-
-<!-- Top Languages Card - Updates in real-time -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveen-671&theme=radical&hide_border=true&layout=compact&langs_count=8&hide=html,css,scss,jupyter%20notebook&exclude_repo=langchain_python_agent&size_weight=0.5&count_weight=0.5&cache_seconds=86400&date=2026-03-13" alt="Top Languages" />
-
-<!-- GitHub Activity Graph - Updates daily -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Naveen-671&theme=redical&hide_border=true&area=true&date=2026-03-13" alt="Contribution Graph" />
-
-</div>
+**Selected Certifications**
+- [Claude Certified Architect – Foundations](https://www.credly.com/badges/edca82e2-3a8f-466e-b77e-b78e7e590e5a) — Anthropic *(Aug 2026)*
+- [Model Context Protocol: Advanced Topics](https://verify.skilljar.com/c/49x3hzjz4cme) & [Intro to MCP](https://verify.skilljar.com/c/xefbumz6549x) — Anthropic
+- [Fine-tuning & RL for LLMs: Intro to Post-training](https://www.deeplearning.ai/certificates/229a62f8-bfd4-48d1-a3b4-a095bef909c1) — DeepLearning.AI
+- [Pydantic for LLM Workflows](https://www.deeplearning.ai/accomplishments/c992d2b3-f46d-4f5e-b9ec-133343ebf0b8) — DeepLearning.AI
+- [OCI 2025 AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=A18A7480D290ED804583BB2B45ABB04976B78C0A94C2C52E9E3139BF421ABFD1) — Oracle
+- [AI Agents Fundamentals](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/Naveen671/2025-08-05.png) — Hugging Face
+- [Artificial Intelligence Fundamentals](https://www.credly.com/badges/868a2af0-eef7-4cd3-86bf-d5d656da8674/linked_in_profile) — IBM SkillsBuild
+- [Google Data Analytics](https://www.coursera.org/account/accomplishments/specialization/6D4TE6RJBM5U) & [Google Cybersecurity](https://www.coursera.org/account/accomplishments/professional-cert/JQ76TVT278HN) — Google / Coursera
+- [Foundational C# with Microsoft](https://www.freecodecamp.org/certification/NaveenR/foundational-c-sharp-with-microsoft) — freeCodeCamp · [HTML Essential Training](https://www.linkedin.com/learning/certificates/ce64aaa28d866a20c05e23eb0b393d6bd262af428a77d26c986f9cbb5d763b79) — LinkedIn Learning
 
 ---
 
-## 🤝 Open to Opportunities
+## GitHub Activity
 
-I'm actively seeking collaborations and roles in:
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Naveen-671&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=a63608&icon_color=a63608&text_color=78716c&cache_seconds=86400&date=2026-12-30" alt="Naveen R GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveen-671&theme=transparent&hide_border=true&layout=compact&langs_count=8&hide=html,css,scss,jupyter%20notebook&title_color=a63608&text_color=78716c&size_weight=0.5&count_weight=0.5&cache_seconds=86400&date=2026-12-30" alt="Top Languages" />
+</p>
 
-- 🤖 **AI Engineering** — Building intelligent systems and AI agents
-- 🌐 **Full-Stack Development** — End-to-end web application development
-- 📚 **RAG Systems** — Retrieval-augmented generation pipelines
-- 🔄 **Agent Orchestration** — Multi-agent workflows and automation
-- 🛠️ **Developer Tooling** — Building tools that improve developer experience
-
-**Have a technical problem or a project requiring reliable AI-driven features? Let's connect!**
-
----
-
-## 📬 Contact Me
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-naveenr--portfolio.vercel.app-blue?style=for-the-badge)](https://naveenr-portfolio-nine.vercel.app/)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Naveen_R-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/naveen-r-dev)
-
-[![Email](https://img.shields.io/badge/Email-naveenr.aidev@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naveenr.aidev@gmail.com)
-
-[![Resume](https://img.shields.io/badge/📄_Resume-View_PDF-success?style=for-the-badge)](https://drive.google.com/file/d/1rpjeVqJMu9Lq5gtuyThpx9EYcl6h7lpq/view?usp=sharing)
-
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Naveen-671&bg_color=00000000&color=78716c&line=a63608&point=e97542&area=true&area_color=e97542&hide_border=true&date=2026-12-30" alt="Contribution Graph" />
+</p>
 
 ---
 
-<div align="center">
-
-  **⭐ If you find my projects interesting, consider starring them!**
-
-  ![Profile Views](https://komarev.com/ghpvc/?username=Naveen-671&color=blueviolet&style=flat-square)
-
-</div>
+**Contact:** [naveenr.aidev@gmail.com](mailto:naveenr.aidev@gmail.com) · [naveenr-portfolio-nine.vercel.app](https://naveenr-portfolio-nine.vercel.app) · [linkedin.com/in/naveen-r-dev](https://www.linkedin.com/in/naveen-r-dev/)
